@@ -1,0 +1,5 @@
+- Explicación roles
+- Github
+- Analizar partes que llevará el programa
+- Explicación InVision y pruebas
+- Ponernos de acuerdo por rol para hacer las tareas

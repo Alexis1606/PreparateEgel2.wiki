@@ -1,1 +1,17 @@
-Aquí estarán las partes del programa
+- Splash screen
+- Manual rápido (Solo la primera vez)
+- Login (Solo la primera vez o si no está logeado)
+- Menú principal
+ - Selección de exámen
+  - Escuela
+  - Examen (Ingreso, de alguna materia, EGEL, EXCIL, Certificación)
+ - Perfil
+ - Ajustes
+- Examenes
+ - Examen rápido (10 preguntas)
+ - Exámen completo (Simiulación del exámen)
+ - Al terminar el examen compartir resultado en redes sociales
+- Acerca de
+- Mis resultados
+ - Comparativa contra otros usuarios
+ - Ranking
